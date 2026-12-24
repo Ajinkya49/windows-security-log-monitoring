@@ -1,0 +1,4 @@
+# Dashboard dependencies. The collector and detector use the standard library.
+streamlit==1.69.0
+pandas==2.3.3
+altair==5.5.0

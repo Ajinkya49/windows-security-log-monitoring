@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+database/
+logs/
+*.db*
+*.sqlite*
+.env*
+.streamlit/secrets.toml
+reports/
+*.csv
+incident-*.html
